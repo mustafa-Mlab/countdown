@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Modern Countdown Timers</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
+    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+  <!-- Design 1 -->
+  <section class="section design-1">
+    <div class="container">
+      <div class="section-title">
+        <div class="design-label">Design 1</div>
+        <h1>We are launching soon</h1>
+        <p>please reload after days</p>
+      </div>
+      <div class="countdown">
+        <div class="countdown-item">
+          <div class="time-box days">0</div>
+          <div class="label">Days</div>
+        </div>
+        <div class="separator">:</div>
+        <div class="countdown-item">
+          <div class="time-box hours">0</div>
+          <div class="label">Hours</div>
+        </div>
+        <div class="separator">:</div>
+        <div class="countdown-item">
+          <div class="time-box minutes">0</div>
+          <div class="label">Minutes</div>
+        </div>
+        <div class="separator">:</div>
+        <div class="countdown-item">
+          <div class="time-box seconds">0</div>
+          <div class="label">Seconds</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Design 2 -->
+  <section class="section design-2">
+    <div class="container">
+      <div class="content-wrapper">
+        <div></div>
+        <div>
+          <div class="section-title">
+            <div class="design-label">Design 2</div>
+            <h1>We are launching soon</h1>
+            <p>Time left until launching</p>
+          </div>
+          <div class="countdown">
+            <div class="countdown-item">
+              <div class="time-box days">0</div>
+              <div class="label">Days</div>
+            </div>
+            <div class="countdown-item">
+              <div class="time-box hours">0</div>
+              <div class="label">Hours</div>
+            </div>
+            <div class="countdown-item">
+              <div class="time-box minutes">0</div>
+              <div class="label">Minutes</div>
+            </div>
+            <div class="countdown-item">
+              <div class="time-box seconds">0</div>
+              <div class="label">Seconds</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Design 3 -->
+  <section class="section design-3">
+    <div class="container">
+      <div class="content-wrapper">
+        <div class="section-title">
+          <div class="design-label">Design 3</div>
+          <h1>We are Launching Soon</h1>
+          <p>please reload after days</p>
+        </div>
+        <div class="countdown">
+          <div class="countdown-item">
+            <div class="time-box days">0</div>
+            <div class="label">Days</div>
+          </div>
+          <div class="countdown-item">
+            <div class="time-box hours">0</div>
+            <div class="label">Hours</div>
+          </div>
+          <div class="countdown-item">
+            <div class="time-box minutes">0</div>
+            <div class="label">Minutes</div>
+          </div>
+          <div class="countdown-item">
+            <div class="time-box seconds">0</div>
+            <div class="label">Seconds</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Design 4 -->
+  <section class="section design-4">
+    <div class="container">
+      <div class="section-title">
+        <div class="design-label">Design 4</div>
+        <h1>We Are Launching Soon</h1>
+        <p>please reload after days</p>
+      </div>
+      <div class="countdown">
+        <div class="countdown-item">
+          <div class="time-box days">0</div>
+          <div class="label">Days</div>
+        </div>
+        <div class="countdown-item">
+          <div class="time-box hours">0</div>
+          <div class="label">Hours</div>
+        </div>
+        <div class="countdown-item">
+          <div class="time-box minutes">0</div>
+          <div class="label">Minutes</div>
+        </div>
+        <div class="countdown-item">
+          <div class="time-box seconds">0</div>
+          <div class="label">Seconds</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Design 5 - Eclipse Countdown -->
+  <section class="section design-5">
+
+    <div class="container">
+      <div class="section-title">
+        <div class="design-label">Design 5</div>
+        <h1>Eclipse Countdown</h1>
+        <p>Time until the celestial event</p>
+      </div>
+      <div class="countdown">
+        <div class="countdown-item">
+          <div class="time-box days">0</div>
+          <div class="label">DAYS</div>
+        </div>
+        <div class="separator">:</div>
+        <div class="countdown-item">
+          <div class="time-box hours">0</div>
+          <div class="label">HOURS</div>
+        </div>
+        <div class="separator">:</div>
+        <div class="countdown-item">
+          <div class="time-box minutes">0</div>
+          <div class="label">MINUTES</div>
+        </div>
+        <div class="separator">:</div>
+        <div class="countdown-item">
+          <div class="time-box seconds">0</div>
+          <div class="label">SECONDS</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+
+    function startCountdown(eventElement, targetDate) {
+      const countDownDate = new Date(targetDate).getTime();
+
+      function update() {
+        const now = new Date().getTime();
+        const distance = countDownDate - now;
+
+        if (distance < 0) {
+          eventElement.querySelector(".countdown").innerHTML = "LAUNCHED!";
+          return;
+        }
+
+        const days = Math.floor(distance / (1000 * 60 * 60 * 24));
+        const hours = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+        const minutes = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+        const seconds = Math.floor((distance % (1000 * 60)) / 1000);
+
+        const daysEl = eventElement.querySelector(".days");
+        const hoursEl = eventElement.querySelector(".hours");
+        const minutesEl = eventElement.querySelector(".minutes");
+        const secondsEl = eventElement.querySelector(".seconds");
+
+        if (daysEl) daysEl.innerHTML = days;
+        if (hoursEl) hoursEl.innerHTML = hours;
+        if (minutesEl) minutesEl.innerHTML = minutes;
+        if (secondsEl) secondsEl.innerHTML = seconds;
+      }
+
+      update();
+      setInterval(update, 1000);
+    }
+
+    // Initialize countdowns with different dates
+    const sections = document.querySelectorAll('.section');
+    const dates = [
+      'Jul 15, 2026 23:59:59',
+      'Jul 20, 2026 15:30:00',
+      'Jul 23, 2026 08:15:00',
+      'Jul 26, 2026 15:00:00',
+      'Jul 31, 2026 07:30:00',
+    ];
+
+    sections.forEach((section, index) => {
+      startCountdown(section, dates[index]);
+    });
+  </script>
+</body>
+
+</html>

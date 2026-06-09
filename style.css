@@ -1,0 +1,716 @@
+  @import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    min-height: 100vh;
+    line-height: 1.6;
+  }
+
+  .section {
+    padding: 80px 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+  }
+
+  /* Design 1 - Clean minimal with subtle background */
+  .design-1 {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .design-1::before {
+    content: '';
+    position: absolute;
+    bottom: -50%;
+    right: -20%;
+    width: 80%;
+    height: 120%;
+    background: linear-gradient(135deg, rgba(116, 75, 162, 0.1) 0%, rgba(102, 126, 234, 0.05) 100%);
+    border-radius: 50%;
+    transform: rotate(-15deg);
+  }
+
+  .design-1 .section-title {
+    position: relative;
+    z-index: 2;
+    margin-bottom: 60px;
+  }
+
+  .design-1 .section-title .design-label {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+
+  .design-1 .section-title h1 {
+    font-size: 48px;
+    font-weight: 700;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    margin-bottom: 10px;
+  }
+
+  .design-1 .section-title p {
+    color: #888;
+    font-size: 18px;
+  }
+
+  .design-1 .countdown {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    position: relative;
+    z-index: 2;
+  }
+
+  .design-1 .countdown-item {
+    text-align: center;
+  }
+
+  .design-1 .time-box {
+    font-size: 72px;
+    font-weight: 800;
+    color: #333;
+    font-family: 'Space Grotesk', sans-serif;
+    margin-bottom: 8px;
+  }
+
+  .design-1 .label {
+    font-size: 14px;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 500;
+  }
+
+  .design-1 .separator {
+    font-size: 60px;
+    color: #ccc;
+    align-self: flex-start;
+    margin-top: 10px;
+  }
+
+  /* Design 2 - Food/lifestyle theme with image */
+  .design-2 {
+    background: linear-gradient(135deg, rgba(245, 247, 250, 0.084) 0%, rgba(195, 207, 226, 0) 100%),
+      url('https://images.unsplash.com/photo-1490818387583-1baba5e638af?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1932&q=80') center/cover;
+    position: relative;
+    color: #333;
+  }
+
+  .design-2 .content-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+  }
+
+  .design-2 .section-title {
+    text-align: left;
+  }
+
+  .design-2 .section-title .design-label {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+
+  .design-2 .section-title h1 {
+    font-size: 56px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 15px;
+    line-height: 1.1;
+  }
+
+  .design-2 .section-title p {
+    color: #666;
+    font-size: 18px;
+    margin-bottom: 50px;
+  }
+
+  .design-2 .countdown {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+  }
+
+  .design-2 .countdown-item {
+    text-align: center;
+    padding: 20px 40px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.5);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+  }
+
+  .design-2 .time-box {
+    font-size: 48px;
+    font-weight: 800;
+    color: #333;
+    font-family: 'Space Grotesk', sans-serif;
+    margin-bottom: 8px;
+  }
+
+  .design-2 .label {
+    font-size: 12px;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 500;
+  }
+
+  /* Design 3 - Card-based layout */
+  .design-3 {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+  }
+
+  .design-3 .content-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 80px;
+  }
+
+  .design-3 .section-title {
+    text-align: left;
+  }
+
+  .design-3 .section-title .design-label {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+
+  .design-3 .section-title h1 {
+    font-size: 64px;
+    font-weight: 800;
+    color: #333;
+    margin-bottom: 15px;
+    line-height: 1.1;
+  }
+
+  .design-3 .section-title p {
+    color: #666;
+    font-size: 18px;
+  }
+
+  .design-3 .countdown {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .design-3 .countdown-item {
+    text-align: center;
+    padding: 40px 30px;
+    background: white;
+    border-radius: 20px;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.1);
+    transition: transform 0.3s ease;
+  }
+
+  .design-3 .countdown-item:hover {
+    transform: translateY(-5px);
+  }
+
+  .design-3 .countdown-item:nth-child(4) {
+    background: linear-gradient(135deg, #333 0%, #555 100%);
+    color: white;
+  }
+
+  .design-3 .time-box {
+    font-size: 56px;
+    font-weight: 800;
+    color: inherit;
+    font-family: 'Space Grotesk', sans-serif;
+    margin-bottom: 8px;
+  }
+
+  .design-3 .label {
+    font-size: 12px;
+    color: #666;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 500;
+  }
+
+  .design-3 .countdown-item:nth-child(4) .label {
+    color: #ccc;
+  }
+
+  /* Design 4 - Gradient cards */
+  .design-4 {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    text-align: center;
+  }
+
+  .design-4 .section-title {
+    margin-bottom: 80px;
+  }
+
+  .design-4 .section-title .design-label {
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 20px;
+    font-weight: 500;
+  }
+
+  .design-4 .section-title h1 {
+    font-size: 48px;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 15px;
+  }
+
+  .design-4 .section-title p {
+    color: #666;
+    font-size: 18px;
+  }
+
+  .design-4 .countdown {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+  }
+
+  .design-4 .countdown-item {
+    text-align: center;
+    padding: 50px 40px;
+    border-radius: 30px;
+    min-width: 200px;
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.3s ease;
+  }
+
+  .design-4 .countdown-item:hover {
+    transform: translateY(-10px);
+  }
+
+  .design-4 .countdown-item:nth-child(1) {
+    background: linear-gradient(135deg, #ff8f93 0%, #ff8cdb 100%);
+  }
+
+  .design-4 .countdown-item:nth-child(2) {
+    background: linear-gradient(135deg, #e097ff96 0%, #fc7da5 100%);
+  }
+
+  .design-4 .countdown-item:nth-child(3) {
+    background: linear-gradient(135deg, #57ea83 0%, #6a9a0a 100%);
+  }
+
+  .design-4 .countdown-item:nth-child(4) {
+    background: linear-gradient(135deg, #13cddb 0%, #3d8eff 100%);
+  }
+
+  .design-4 .time-box {
+    font-size: 64px;
+    font-weight: 800;
+    color: white;
+    font-family: 'Space Grotesk', sans-serif;
+    margin-bottom: 8px;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+  }
+
+  .design-4 .label {
+    font-size: 14px;
+    color: rgba(255, 255, 255, 0.9);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-weight: 600;
+  }
+
+  /* Design 5 - Eclipse Countdown */
+  .design-5 {
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5)), url('https://images.unsplash.com/photo-1686031858167-504f8cc88a2d?q=80&w=1206&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+
+    text-align: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+
+
+
+
+
+
+  .design-5 .container {
+    position: relative;
+    z-index: 2;
+  }
+
+  .design-5 .section-title {
+    margin-bottom: 80px;
+    text-align: center;
+  }
+
+  .design-5 .section-title .design-label {
+    font-size: 18px;
+    color: #eaecef;
+    margin-bottom: 20px;
+    font-weight: 500;
+    letter-spacing: 1px;
+  }
+
+  .design-5 .section-title h1 {
+    font-size: 64px;
+    font-weight: 700;
+    color: white;
+    margin-bottom: 15px;
+    text-shadow: 0 0 30px rgba(59, 130, 246, 0.3);
+  }
+
+  .design-5 .section-title p {
+    color: #94a3b8;
+    font-size: 18px;
+  }
+
+  .design-5 .countdown {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 60px;
+  }
+
+  .design-5 .countdown-item {
+    text-align: center;
+  }
+
+  .design-5 .time-box {
+    font-size: 96px;
+    font-weight: 300;
+    color: #ffffff;
+    font-family: 'Space Grotesk', sans-serif;
+    margin-bottom: 12px;
+    text-shadow: 0 0 20px rgba(255, 255, 255, 0.3);
+  }
+
+  .design-5 .label {
+    font-size: 12px;
+    color: #64748b;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    font-weight: 500;
+  }
+
+  .design-5 .separator {
+    font-size: 48px;
+    color: #64748b;
+    font-weight: 300;
+    opacity: 0.7;
+  }
+
+  /* Responsive Design */
+  @media (max-width: 1200px) {
+    .container {
+      max-width: 1000px;
+    }
+
+    .design-2 .content-wrapper,
+    .design-3 .content-wrapper {
+      gap: 60px;
+    }
+
+    .design-5 .eclipse-bg {
+      width: 300px;
+      height: 300px;
+    }
+  }
+
+  @media (max-width: 992px) {
+    .section {
+      padding: 60px 0;
+    }
+
+    .design-1 .section-title h1,
+    .design-4 .section-title h1 {
+      font-size: 40px;
+    }
+
+    .design-2 .section-title h1 {
+      font-size: 48px;
+    }
+
+    .design-3 .section-title h1 {
+      font-size: 56px;
+    }
+
+    .design-5 .section-title h1 {
+      font-size: 52px;
+    }
+
+    .design-2 .content-wrapper,
+    .design-3 .content-wrapper {
+      grid-template-columns: 1fr;
+      gap: 50px;
+      text-align: center;
+    }
+
+    .design-2 .section-title,
+    .design-3 .section-title {
+      text-align: center;
+    }
+
+    .design-4 .countdown {
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .design-5 .eclipse-bg {
+      left: 5%;
+      width: 250px;
+      height: 250px;
+    }
+
+    .design-5 .countdown {
+      gap: 40px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .container {
+      padding: 0 15px;
+    }
+
+    .section {
+      padding: 40px 0;
+      min-height: auto;
+    }
+
+    /* Design 1 Mobile */
+    .design-1 .section-title h1 {
+      font-size: 32px;
+    }
+
+    .design-1 .countdown {
+      gap: 15px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+
+    .design-1 .time-box {
+      font-size: 48px;
+    }
+
+    .design-1 .separator {
+      display: none;
+    }
+
+    .design-1 .countdown-item {
+      min-width: 80px;
+    }
+
+    /* Design 2 Mobile */
+    .design-2 .section-title h1 {
+      font-size: 36px;
+    }
+
+    .design-2 .countdown {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 20px;
+    }
+
+    .design-2 .countdown-item {
+      padding: 25px 15px;
+    }
+
+    .design-2 .time-box {
+      font-size: 36px;
+    }
+
+    /* Design 3 Mobile */
+    .design-3 .section-title h1 {
+      font-size: 42px;
+    }
+
+    .design-3 .countdown {
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .design-3 .countdown-item {
+      padding: 30px 20px;
+    }
+
+    .design-3 .time-box {
+      font-size: 42px;
+    }
+
+    /* Design 4 Mobile */
+    .design-4 .section-title h1 {
+      font-size: 32px;
+    }
+
+    .design-4 .countdown {
+      flex-direction: column;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .design-4 .countdown-item {
+      min-width: 280px;
+      padding: 40px 30px;
+    }
+
+    .design-4 .time-box {
+      font-size: 56px;
+    }
+
+    /* Design 5 Mobile */
+    .design-5 .section-title h1 {
+      font-size: 36px;
+    }
+
+    .design-5 .eclipse-bg {
+      display: none;
+    }
+
+    .design-5 .countdown {
+      flex-direction: column;
+      gap: 30px;
+    }
+
+    .design-5 .time-box {
+      font-size: 64px;
+    }
+
+    .design-5 .separator {
+      display: none;
+    }
+  }
+
+  @media (max-width: 480px) {
+    .container {
+      padding: 0 10px;
+    }
+
+    /* Design 1 Extra Small */
+    .design-1 .section-title h1 {
+      font-size: 28px;
+    }
+
+    .design-1 .time-box {
+      font-size: 36px;
+    }
+
+    .design-1 .countdown {
+      gap: 10px;
+    }
+
+    /* Design 2 Extra Small */
+    .design-2 .section-title h1 {
+      font-size: 28px;
+    }
+
+    .design-2 .countdown {
+      grid-template-columns: 1fr 1fr;
+      gap: 15px;
+    }
+
+    .design-2 .countdown-item {
+      padding: 20px 12px;
+    }
+
+    .design-2 .time-box {
+      font-size: 28px;
+    }
+
+    /* Design 3 Extra Small */
+    .design-3 .section-title h1 {
+      font-size: 32px;
+    }
+
+    .design-3 .countdown-item {
+      padding: 25px 15px;
+    }
+
+    .design-3 .time-box {
+      font-size: 36px;
+    }
+
+    /* Design 4 Extra Small */
+    .design-4 .section-title h1 {
+      font-size: 28px;
+    }
+
+    .design-4 .countdown-item {
+      min-width: 250px;
+      padding: 35px 25px;
+    }
+
+    .design-4 .time-box {
+      font-size: 48px;
+    }
+
+    /* Design 5 Extra Small */
+    .design-5 .section-title h1 {
+      font-size: 28px;
+    }
+
+    .design-5 .time-box {
+      font-size: 48px;
+    }
+  }
+
+  @media (max-width: 360px) {
+
+    /* Ultra small screens */
+    .design-1 .section-title h1,
+    .design-2 .section-title h1,
+    .design-3 .section-title h1,
+    .design-4 .section-title h1,
+    .design-5 .section-title h1 {
+      font-size: 24px;
+    }
+
+    .design-2 .countdown,
+    .design-3 .countdown {
+      grid-template-columns: 1fr;
+    }
+
+    .design-4 .countdown-item {
+      min-width: 220px;
+    }
+
+    .design-1 .time-box,
+    .design-3 .time-box {
+      font-size: 32px;
+    }
+
+    .design-2 .time-box {
+      font-size: 24px;
+    }
+
+    .design-4 .time-box {
+      font-size: 42px;
+    }
+
+    .design-5 .time-box {
+      font-size: 36px;
+    }
+  }
